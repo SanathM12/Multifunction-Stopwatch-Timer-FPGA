@@ -1,0 +1,4 @@
+ERROR: Exception caught trying to open file C:\Users\sanat\OneDrive\Desktop\College\ECE\Fall 2024\ECE 316\ECE 316 Lab 6\ECE316Lab6\ECE316Lab6.runs\synth_1/runme.log
+	Exception name: Error
+	Exception error code: 70
+	Exception message: Permission denied

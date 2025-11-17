@@ -1,0 +1,24 @@
+#-----------------------------------------------------------
+# Vivado v2024.1 (64-bit)
+# SW Build 5076996 on Wed May 22 18:37:14 MDT 2024
+# IP Build 5075265 on Wed May 22 21:45:21 MDT 2024
+# SharedData Build 5076995 on Wed May 22 18:29:18 MDT 2024
+# Start of session at: Mon Nov 18 17:36:51 2024
+# Process ID: 22804
+# Current directory: C:/Users/sanat/OneDrive/Desktop/College/ECE/Fall 2024/ECE 316/ECE 316 Lab 6/ECE316Lab6/ECE316Lab6.runs/impl_1
+# Command line: vivado.exe -log lab6main.vdi -applog -product Vivado -messageDb vivado.pb -mode batch -source lab6main.tcl -notrace
+# Log file: C:/Users/sanat/OneDrive/Desktop/College/ECE/Fall 2024/ECE 316/ECE 316 Lab 6/ECE316Lab6/ECE316Lab6.runs/impl_1/lab6main.vdi
+# Journal file: C:/Users/sanat/OneDrive/Desktop/College/ECE/Fall 2024/ECE 316/ECE 316 Lab 6/ECE316Lab6/ECE316Lab6.runs/impl_1\vivado.jou
+# Running On        :Sanath_Computer
+# Platform          :Windows Server 2016 or Windows 10
+# Operating System  :22631
+# Processor Detail  :13th Gen Intel(R) Core(TM) i9-13900H
+# CPU Frequency     :2995 MHz
+# CPU Physical cores:14
+# CPU Logical cores :20
+# Host memory       :16785 MB
+# Swap memory       :9126 MB
+# Total Virtual     :25912 MB
+# Available Virtual :6042 MB
+#-----------------------------------------------------------
+source lab6main.tcl -notrace

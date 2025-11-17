@@ -1,0 +1,28 @@
+<?xml version="1.0"?>
+<Checkpoint Version="22" Minor="0">
+	<BUILD_NUMBER Name="5076996"/>
+	<FULL_BUILD Name="SW Build 5076996 on Wed May 22 18:37:14 MDT 2024"/>
+	<PRODUCT Name="Vivado v2024.1 (64-bit)"/>
+	<Part Name="xc7a35tcpg236-1"/>
+	<FeatureSet Name="FeatureSet_Classic"/>
+	<NEXTGEN_VERSAL Name="0"/>
+	<Top Name="lab6main"/>
+	<DisableAutoIOBuffers Name="0"/>
+	<OutOfContext Name="0"/>
+	<MacroLevel Name="1"/>
+	<RunGenerated Name="1"/>
+	<HDPlatform Name="0"/>
+	<File Type="VERILOG_STUB" Name="lab6main_stub.v" ModTime="1731983331"/>
+	<File Type="VHDL_STUB" Name="lab6main_stub.vhdl" ModTime="1731983331"/>
+	<File Type="PARAMXML" Name="lab6main_param.xml" ModTime="1731983331"/>
+	<File Type="PARAMXML" Name="lab6main_param.xml" ModTime="1731983331"/>
+	<File Type="SHAPE" Name="lab6main.shape" ModTime="1731983331"/>
+	<File Type="XN" Name="lab6main.xn" ModTime="1731983331"/>
+	<File Type="EDIF" Name="lab6main.edf" ModTime="1731983331"/>
+	<File Type="INCR" Name="lab6main.incr" ModTime="1731983331"/>
+	<File Type="RDA" Name="lab6main.rda" ModTime="1731983331"/>
+	<File Type="JSON_RDA" Name="lab6main_rda.json" ModTime="1731983331"/>
+	<File Type="WDF" Name="lab6main.wdf" ModTime="1731983331"/>
+	<File Type="SYNTH" Name="lab6main.synth" ModTime="1731983331"/>
+</Checkpoint>
+
